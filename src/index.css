@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+}
+.active {
+  font-weight: bold;
+  color: red;
+}
